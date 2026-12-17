@@ -12,6 +12,8 @@ To use the result, make a new save folder, copy `summary`, `cover` and `customba
 
 Support for BT data included, and New Houses/BT Structures.
 
+3D view: the "3D view" button in the editor opens `viewer3d.html` beside the map. It follows every paint stroke, undo and paste, and shows terrain, water, mountains, trees, fertility, roads and structures (structures face one way, the editor has no rotation for them). Keep `viewer3d.html` next to `index.html`.
+
 Access via `kceditor.soilguessr.com`
 
 All rights reserved. See LICENSE.txt.
